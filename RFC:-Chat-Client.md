@@ -20,10 +20,10 @@ In draft
 //insert proposal here
 
 # Record of Votes
-+1 Rachael Austin
-+1 Patrick Clark
-+1 Evan Dorn
-+1 Dylan Cowden
++1 Rachael Austin  
++1 Patrick Clark  
++1 Evan Dorn  
++1 Dylan Cowden  
 
 # Resolution
 In draft
