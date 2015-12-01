@@ -6,7 +6,7 @@ Request for Comments									Evan Dorn
 
 CPSC 3600 Project Protocol: Chat   
 Abstract   
-The CPSC 3600 Project Protocol (C3PP) is a stateful application-level protocol for short, encrypted message delivery between multiple clients using a server. This document provides an overview of the C3PP architecture and its associated terminology, and defines its message syntax and parsing requirements.
+The CPSC 3600 Project Protocol (C3PP) is a stateful application-level protocol for short, encrypted message delivery between multiple clients using a server. This document provides an overview of the C3PP architecture and its associated terminology, and defines its message syntax and parsing requirements.   
  
 Table of Contents   
 1.	Introduction………………………………………………………………………………………………………………………………. 3   
