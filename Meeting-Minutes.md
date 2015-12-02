@@ -10,7 +10,7 @@
 
 # Meeting 12/1/2015
 
-* Rachael Austin, Patrick Clark, and Dylan Cowden were present at this meeting
+* All group members were present at this meeting
 * It was agreed that the project was going well and we would meet tomorrow to finish up
 
 
